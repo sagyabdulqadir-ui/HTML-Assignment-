@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+        <center>
+            <table border="1px">
+                <tr>
+                    <td>
+                        <img src="assest/picture/sylani.jpg"alt="sylani"
+                             width="90px" height="90px">
+                    </td>
+
+                    <td><a href="index.html"><b>Home</b></a></td>
+                    <td><a href="about.html"><b>About</b></a></td>
+                    <td><a href="gallery.html"><b>Gallery</b></a></td>
+                    <td><a href="media.html"><b>Media</b></a></td>
+                    <td><a href="contact.html"><b>Contact</b></a></td>
+                    <td><a href="login.html"><b>Login</b></a></td>
+                    <td><a href="register.html"><b>Register</b></a></td>
+                </tr>
+            </table>
+        </center>
+    </nav>
+      
+    </header>
+
+    <main style="text-align: center;"> 
+        
+        <h1>Login page</h1>
+        <hr> 
+
+        <h3>Please login to continue</h3>
+        <hr> 
+
+        <div style="border: 1px solid black; width: 250px; margin: 20px auto; padding: 15px; text-align: left;">
+            
+            <fieldset style="border: none; padding: 0; margin: 0;">
+                <legend>Login</legend>
+                
+                <form action="/handle_login" method="post"> 
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="user_email" placeholder="Email" required style="width: 95%;">
+                    <br><br>
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="user_password" placeholder="Password" required style="width: 95%;">
+                    <br><br>
+
+                    <input type="submit" value="Login">
+                    <br><br>
+                    
+                    <a href="#">Not a user?</a>
+
+                </form>
+            </fieldset>
+        </div>
+        
+    </main>
+
+    <footer>
+        <hr> 
+        <p style="text-align: center;">Copyright &copy; 2025. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
